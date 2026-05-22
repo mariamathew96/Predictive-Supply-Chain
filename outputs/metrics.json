@@ -1,0 +1,16 @@
+{
+    "roc_auc": 0.8243907386134833,
+    "confusion_matrix": [
+        [
+            20242,
+            53
+        ],
+        [
+            1430,
+            313
+        ]
+    ],
+    "baseline_cost": 26145.0,
+    "net_savings": 3597.0,
+    "intervention_spend": 1098.0
+}
